@@ -21,6 +21,7 @@
   - Python
   - SQL(logic game once you ubderstand the rules)
   - Typescript(kinda js thing? -> simply different functionality)
+  - using ai is not currently my policy
 
 <!--- 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
